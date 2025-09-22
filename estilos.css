@@ -1,0 +1,165 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #fff;
+    text-align: center;
+    overflow: hidden;
+    position: relative;
+    height: 100vh;
+    background-image: url('imagen1.jpg'); /* Asegúrate de que la imagen se llame 'imagen1.jpg' */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Efecto de brillo animado para el fondo */
+body::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: radial-gradient(circle, rgba(255, 255, 255, 0.3) 0%, rgba(255, 255, 255, 0) 70%);
+    animation: pulseGlow 5s infinite ease-in-out;
+    z-index: 1;
+}
+
+.container {
+    position: relative;
+    z-index: 2; /* Asegura que el texto y la imagen estén sobre el brillo */
+    display: flex; /* Cambiamos a flexbox para organizar los elementos */
+    flex-direction: column; /* Apila los elementos verticalmente */
+    align-items: center; /* Centra los elementos horizontalmente */
+    justify-content: center; /* Centra los elementos verticalmente en el contenedor */
+}
+
+h1 {
+    font-size: 3em;
+    font-weight: bold;
+    font-style: italic; /* Letras cursivas */
+    text-shadow: 0 0 10px rgba(255, 255, 255, 0.7), 0 0 20px rgba(255, 255, 255, 0.5); /* Brillo en las letras */
+    margin-bottom: 20px; /* Espacio entre el texto y la imagen de abajo */
+}
+
+h1 span {
+    display: inline-block; /* Crucial para la animación */
+    animation: flotar 3s ease-in-out infinite;
+    animation-delay: calc(0.1s * var(--i));
+}
+
+/* Define el retraso para cada letra */
+h1 span:nth-child(1) { --i: 1; }
+h1 span:nth-child(2) { --i: 2; }
+h1 span:nth-child(3) { --i: 3; }
+h1 span:nth-child(4) { --i: 4; }
+h1 span:nth-child(5) { --i: 5; }
+h1 span:nth-child(6) { --i: 6; }
+h1 span:nth-child(7) { --i: 7; }
+h1 span:nth-child(8) { --i: 8; }
+h1 span:nth-child(9) { --i: 9; }
+h1 span:nth-child(10) { --i: 10; }
+h1 span:nth-child(11) { --i: 11; }
+h1 span:nth-child(12) { --i: 12; }
+h1 span:nth-child(13) { --i: 13; }
+h1 span:nth-child(14) { --i: 14; }
+h1 span:nth-child(15) { --i: 15; }
+h1 span:nth-child(16) { --i: 16; }
+h1 span:nth-child(17) { --i: 17; }
+h1 span:nth-child(18) { --i: 18; }
+h1 span:nth-child(19) { --i: 19; }
+h1 span:nth-child(20) { --i: 20; }
+h1 span:nth-child(21) { --i: 21; }
+h1 span:nth-child(22) { --i: 22; }
+h1 span:nth-child(23) { --i: 23; }
+h1 span:nth-child(24) { --i: 24; }
+h1 span:nth-child(25) { --i: 25; }
+h1 span:nth-child(26) { --i: 26; }
+h1 span:nth-child(27) { --i: 27; }
+h1 span:nth-child(28) { --i: 28; }
+h1 span:nth-child(29) { --i: 29; }
+h1 span:nth-child(30) { --i: 30; }
+h1 span:nth-child(31) { --i: 31; }
+h1 span:nth-child(32) { --i: 32; }
+h1 span:nth-child(33) { --i: 33; }
+h1 span:nth-child(34) { --i: 34; }
+h1 span:nth-child(35) { --i: 35; }
+h1 span:nth-child(36) { --i: 36; }
+h1 span:nth-child(37) { --i: 37; }
+h1 span:nth-child(38) { --i: 38; }
+h1 span:nth-child(39) { --i: 39; }
+h1 span:nth-child(40) { --i: 40; }
+h1 span:nth-child(41) { --i: 41; }
+h1 span:nth-child(42) { --i: 42; }
+h1 span:nth-child(43) { --i: 43; }
+h1 span:nth-child(44) { --i: 44; }
+h1 span:nth-child(45) { --i: 45; }
+h1 span:nth-child(46) { --i: 46; }
+h1 span:nth-child(47) { --i: 47; }
+h1 span:nth-child(48) { --i: 48; }
+h1 span:nth-child(49) { --i: 49; }
+h1 span:nth-child(50) { --i: 50; }
+h1 span:nth-child(51) { --i: 51; }
+h1 span:nth-child(52) { --i: 52; }
+h1 span:nth-child(53) { --i: 53; }
+h1 span:nth-child(54) { --i: 54; }
+h1 span:nth-child(55) { --i: 55; }
+h1 span:nth-child(56) { --i: 56; }
+h1 span:nth-child(57) { --i: 57; }
+h1 span:nth-child(58) { --i: 58; }
+h1 span:nth-child(59) { --i: 59; }
+h1 span:nth-child(60) { --i: 60; }
+h1 span:nth-child(61) { --i: 61; }
+h1 span:nth-child(62) { --i: 62; }
+h1 span:nth-child(63) { --i: 63; }
+h1 span:nth-child(64) { --i: 64; }
+h1 span:nth-child(65) { --i: 65; }
+h1 span:nth-child(66) { --i: 66; }
+h1 span:nth-child(67) { --i: 67; }
+h1 span:nth-child(68) { --i: 68; }
+h1 span:nth-child(69) { --i: 69; }
+
+
+/* Animación para el efecto flotante */
+@keyframes flotar {
+    0% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+    100% { transform: translateY(0); }
+}
+
+/* Animación para el brillo del fondo */
+@keyframes pulseGlow {
+    0% {
+        transform: scale(1);
+        opacity: 0.8;
+    }
+    50% {
+        transform: scale(1.2);
+        opacity: 0.5;
+    }
+    100% {
+        transform: scale(1);
+        opacity: 0.8;
+    }
+}
+
+/* Estilos para la nueva imagen */
+.bottom-image {
+    max-width: 300px; /* Tamaño máximo para la imagen (ajusta a tu gusto) */
+    height: auto; /* Mantiene la proporción de la imagen */
+    margin-top: 20px; /* Espacio encima de la imagen */
+    border-radius: 10px; /* Bordes ligeramente redondeados */
+    box-shadow: 0 0 15px rgba(255, 255, 255, 0.7); /* Sombra suave para que resalte */
+    animation: imageFadeIn 2s ease-out 3s forwards; /* Aparece después del texto */
+    opacity: 0; /* Inicialmente invisible */
+}
+
+/* Animación para que la imagen aparezca suavemente */
+@keyframes imageFadeIn {
+    to {
+        opacity: 1;
+    }
+}
